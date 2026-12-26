@@ -4,6 +4,16 @@ A lightweight XFCE panel control center for Wi-Fi, volume, brightness and batter
 
 ThinTail runs inside the existing `xfce4-panel` process, so it adds no background processes and uses far less RAM than the three plugins it replaces (about 4.3 MiB vs 29 MiB PSS in testing).
 
+## Screenshots
+
+![Panel icons](screenshots/panel.png)
+
+![Popup](screenshots/popup.png)
+
+![Wi-Fi list](screenshots/wifi-list.png)
+
+![Properties](screenshots/properties.png)
+
 ## Install
 
 For Debian 13 (trixie) amd64, download `xfce4-thintail-plugin_0.1.0_amd64.deb` from the Releases page and run:
