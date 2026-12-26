@@ -8,9 +8,9 @@ ThinTail runs inside the existing `xfce4-panel` process, so it adds no backgroun
 
 ![Panel icons](screenshots/panel.png)
 
-![Popup](screenshots/popup.png)
+<img src="screenshots/popup.png" alt="Popup" width="200">
 
-![Wi-Fi list](screenshots/wifi-list.png)
+<img src="screenshots/wifi-list.png" alt="Wi-Fi list" width="200">
 
 ![Properties](screenshots/properties.png)
 
