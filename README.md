@@ -1,6 +1,6 @@
 <h1 align="center">ThinTail</h1>
 
-<p align="center"><img src="icons/thintail.png" alt="ThinTail icon" width="32"></p>
+<p align="center"><img src="icons/thintail.png" alt="ThinTail icon" width="48"></p>
 
 A lightweight XFCE panel control center for Wi-Fi, volume, brightness and battery in one compact popup. It replaces nm-applet, the PulseAudio panel plugin and the Power Manager panel plugin.
 
