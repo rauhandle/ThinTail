@@ -1,0 +1,13 @@
+/build/
+/AGENTS.md
+/SPEC.md
+/RAM-MEASURE.md
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars
+/debian/*.debhelper.log
+/debian/tmp/
+/debian/xfce4-thintail-plugin/
+/obj-*/
+/*.deb

@@ -1,0 +1,23 @@
+Source: xfce4-thintail-plugin
+Section: xfce
+Priority: optional
+Maintainer: rauhandle <rauhandle@gmail.com>
+Build-Depends: debhelper-compat (= 13),
+ cmake,
+ ninja-build,
+ pkg-config,
+ libgtk-3-dev,
+ libxfce4panel-2.0-dev,
+ libpulse-dev,
+ libnm-dev,
+ libkeybinder-3.0-dev
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: xfce4-thintail-plugin
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, xfce4-panel, network-manager, pulseaudio | pipewire-pulse, upower, systemd
+Description: lightweight XFCE panel control center
+ Control center plugin for Wi-Fi, volume, brightness and battery in a
+ single compact popup, replacing nm-applet, the PulseAudio panel plugin
+ and the Power Manager panel plugin.
